@@ -1,0 +1,11 @@
+[cpu]
+core=normal
+cycles=fixed 45000
+[mixer]
+nosound=false
+rate=44100
+[speaker]
+pcspeaker=true
+pcrate=44100
+[midi]
+mpu401=none
